@@ -2,7 +2,6 @@
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML-orange.svg)
-![License](https://img.shields.io/badge/License-MIT-green.svg)
 ![Status](https://img.shields.io/badge/Status-Completed-success.svg)
 
 A comprehensive implementation of **popular clustering algorithms** in Machine Learning using Python. This repository demonstrates how different unsupervised learning techniques discover hidden structures in unlabeled datasets through visualization, mathematical intuition, and practical implementation.
@@ -219,14 +218,6 @@ AI & Machine Learning Student
 
 GitHub: https://github.com/gnani291
 
-LinkedIn: https://www.linkedin.com/in/gnani291
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License.
-
----
+LinkedIn:https://www.linkedin.com/in/gnaneswar-tadiparthi-75a2b2328/
 
 ### If you found this repository helpful, don't forget to ⭐ Star the repository!
