@@ -8,7 +8,6 @@ A comprehensive implementation of **popular clustering algorithms** in Machine L
 
 Whether you're a student learning Machine Learning, preparing for interviews, or exploring clustering techniques for real-world projects, this repository provides a hands-on learning resource.
 
----
 
 ## 📖 Project Overview
 
