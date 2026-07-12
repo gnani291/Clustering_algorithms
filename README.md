@@ -43,7 +43,6 @@ This project explores multiple clustering techniques, comparing their strengths,
 * Model comparison
 * Advantages & limitations of each algorithm
 
----
 
 ## 🛠️ Technologies Used
 
