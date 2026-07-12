@@ -15,7 +15,6 @@ Clustering is one of the most fundamental tasks in **Unsupervised Machine Learni
 
 This project explores multiple clustering techniques, comparing their strengths, weaknesses, assumptions, and ideal use cases through practical implementations.
 
----
 
 ## ✨ Algorithms Implemented
 
