@@ -56,7 +56,6 @@ This project explores multiple clustering techniques, comparing their strengths,
 * Google Colab
 * Jupyter Notebook
 
----
 
 ## 📂 Repository Structure
 
