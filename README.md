@@ -28,7 +28,6 @@ This project explores multiple clustering techniques, comparing their strengths,
 * ✅ Fuzzy C-Means Clustering
 * ✅ Spectral Clustering
 
----
 
 ## 📊 Topics Covered
 
